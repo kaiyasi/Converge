@@ -4,7 +4,7 @@
 
 **Line 與 Discord 跨平台訊息橋接機器人**
 
-[![License: KYL Open](https://img.shields.io/badge/License-KYL%20Open-blue.svg)](LICENSE)
+[![License: MPL-2.0](https://img.shields.io/badge/License-MPL--2.0-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Discord.py](https://img.shields.io/badge/Discord.py-2.0+-7289DA.svg)](https://discordpy.readthedocs.io/)
 [![Line SDK](https://img.shields.io/badge/Line_SDK-3.0+-00C300.svg)](https://developers.line.biz/)
@@ -429,7 +429,7 @@ black --check .
 
 ## 📄 授權
 
-本專案採用 [KYL Open 授權條款](./LICENSE)。
+本專案採用 [MPL-2.0 授權條款](./LICENSE)。
 
 ---
 
